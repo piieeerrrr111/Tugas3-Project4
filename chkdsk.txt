@@ -1,0 +1,47 @@
+The type of the file system is NTFS.
+
+WARNING!  /F parameter not specified.
+Running CHKDSK in read-only mode.
+
+Stage 1: Examining basic file system structure ...
+Progress: 0 of 256 done; Stage:  0%; Total:  4%; ETA:   0:00:02    Progress: 256 of 256 done; Stage: 100%; Total: 13%; ETA:   0:00:02 .                                                                                                                                                                                  256 file records processed.                                                        
+File verification completed.
+ Phase duration (File record verification): 1.59 milliseconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 31%; ETA:   0:00:02 ..                                                                                                                                                                                 0 large file records processed.                                   
+ Phase duration (Orphan file record recovery): 1.54 milliseconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 31%; ETA:   0:00:02 ...                                                                                                                                                                                0 bad file records processed.                                     
+ Phase duration (Bad file record checking): 0.03 milliseconds.
+
+Stage 2: Examining file name linkage ...
+Progress: 13 of 13 done; Stage: 100%; Total: 59%; ETA:   0:00:01                                                                                                                                                                                    13 reparse records processed.                                      
+Progress: 354 of 354 done; Stage: 100%; Total: 65%; ETA:   0:00:01 .                                                                                                                                                                                  354 index entries processed.                                                       
+Index verification completed.
+ Phase duration (Index verification): 2.38 milliseconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 65%; ETA:   0:00:01 ..                                                                                                                                                                                 0 unindexed files scanned.                                        
+ Phase duration (Orphan reconnection): 0.08 milliseconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 65%; ETA:   0:00:01 ...                                                                                                                                                                                0 unindexed files recovered to lost and found.                    
+ Phase duration (Orphan recovery to lost and found): 0.03 milliseconds.
+Progress: 13 of 13 done; Stage: 100%; Total: 66%; ETA:   0:00:01                                                                                                                                                                                    13 reparse records processed.                                      
+ Phase duration (Reparse point and Object ID verification): 0.15 milliseconds.
+
+Stage 3: Examining security descriptors ...
+Security descriptor verification completed.
+ Phase duration (Security descriptor verification): 1.53 milliseconds.
+Progress: 0 of 0 done; Stage: 100%; Total: 99%; ETA:   0:00:00 .                                                                                                                                                                                  49 data files processed.                                           
+ Phase duration (Data attribute verification): 0.03 milliseconds.
+
+Windows has scanned the file system and found no problems.
+No further action is required.
+
+  31947775 KB total disk space.
+     57172 KB in 65 files.
+        96 KB in 51 indexes.
+         0 KB in bad sectors.
+     45167 KB in use by the system.
+     43520 KB occupied by the log file.
+  31845340 KB available on disk.
+
+      4096 bytes in each allocation unit.
+   7986943 total allocation units on disk.
+   7961335 allocation units available on disk.
+Total duration: 7.47 milliseconds (7 ms).
